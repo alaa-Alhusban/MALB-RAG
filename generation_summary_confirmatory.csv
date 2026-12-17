@@ -1,0 +1,9 @@
+condition,questions,n,abstention_rate,numeric_match_when_answered,token_f1_when_answered,context_contains_gold,cites_other_university
+oracle,unanswerable,18,1.0,,,,0.0
+oracle,answerable,28,0.03571428571428571,0.1875,0.14073137767022212,1.0,0.0
+retrieval:bge_m3:P0,unanswerable,18,0.16666666666666666,,0.0,,0.8333333333333334
+retrieval:bge_m3:P0,answerable,28,0.07142857142857142,0.0,0.09966056209709467,0.39285714285714285,0.6785714285714286
+retrieval:malb_v4:MALB_v4,unanswerable,18,0.1111111111111111,,0.0,,0.8888888888888888
+retrieval:malb_v4:MALB_v4,answerable,28,0.07142857142857142,0.06666666666666667,0.07587942073838992,0.42857142857142855,0.8571428571428571
+retrieval:malb_v4_uni:MALB_v4_uni,unanswerable,18,0.6666666666666666,,0.0,,0.0
+retrieval:malb_v4_uni:MALB_v4_uni,answerable,28,0.07142857142857142,0.0625,0.10294102340238133,0.8928571428571429,0.0

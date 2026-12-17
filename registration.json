@@ -1,0 +1,43 @@
+{
+  "set": "student46",
+  "frozen_config_sha256": "2c41c8c1b783ca59de0054b767757ea873a958c5382db534c4dffe474a99cac0",
+  "test_data_sha256": {
+    "student46_needs.csv": "d49e6194fe2b1e00a2456c8013acab253c50e328594c47376256f04c9ef7f11d",
+    "student46_queries.csv": "9dea5ad8549dfda9fa446b3101aef146ea92e2841797e552f3a5bef955b5fde3"
+  },
+  "code_sha1": {
+    "student_set.py": "f29472462150ee5f36cc73b5f9d59145a9d3513d",
+    "confirmatory.py": "0fe86db6c21552ba05d12cfcb5284efe3b7d2d3f",
+    "malb_cv.py": "17f4a0bbfcdf244819fa0ea23bffb11904381db3"
+  },
+  "primary_hypotheses": [
+    "MALB_v4_profilefilter > dense_rerank50_profilefilter (ndcg@10, need-level paired, Holm within the primary family)",
+    "MALB_v4 > dense_rerank50 (ndcg@10, need-level paired, Holm within the primary family)"
+  ],
+  "secondary": [
+    "MALB_v4_profilefilter vs MALB_v4",
+    "MALB_v4_votefilter vs MALB_v4",
+    "dense_rerank50_profilefilter vs dense_rerank50",
+    "MALB_v4_profilefilter vs dense_trans_rerank50_profilefilter",
+    "MALB_v4 vs dense_trans_rerank50"
+  ],
+  "first_registered_at": "2026-12-17T14:03:53",
+  "runs": [
+    {
+      "started_at": "2026-12-17T14:03:53",
+      "code_sha1": {
+        "student_set.py": "f29472462150ee5f36cc73b5f9d59145a9d3513d",
+        "confirmatory.py": "0fe86db6c21552ba05d12cfcb5284efe3b7d2d3f",
+        "malb_cv.py": "17f4a0bbfcdf244819fa0ea23bffb11904381db3"
+      }
+    },
+    {
+      "started_at": "2026-12-17T14:15:01",
+      "code_sha1": {
+        "student_set.py": "f29472462150ee5f36cc73b5f9d59145a9d3513d",
+        "confirmatory.py": "0fe86db6c21552ba05d12cfcb5284efe3b7d2d3f",
+        "malb_cv.py": "17f4a0bbfcdf244819fa0ea23bffb11904381db3"
+      }
+    }
+  ]
+}

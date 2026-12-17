@@ -1,0 +1,20 @@
+{
+  "set": "student46",
+  "smoke": false,
+  "seconds": 713.2,
+  "frozen_config_sha256": "2c41c8c1b783ca59de0054b767757ea873a958c5382db534c4dffe474a99cac0",
+  "registered_at": "2026-12-17T14:03:53",
+  "n_passages": 1634,
+  "n_needs": 46,
+  "n_answerable_needs": 28,
+  "university_named_in_question": 0,
+  "vote_accuracy": 0.17391304347826086,
+  "vote_no_decision": 0.17391304347826086,
+  "reranker": {
+    "checkpoint": "BAAI/bge-reranker-v2-m3",
+    "backend": "FlagEmbedding.FlagReranker",
+    "max_length": 512,
+    "precision": "fp16"
+  },
+  "generation": "performed"
+}

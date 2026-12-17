@@ -1,0 +1,8 @@
+variant,unanswerable,answerable
+MALB_v4,0.9666666666666666,0.7714285714285715
+MALB_v4_profilefilter,0.0,0.0
+MALB_v4_votefilter,0.8888888888888888,0.7714285714285715
+dense_rerank50,0.9888888888888889,0.7000000000000001
+dense_rerank50_profilefilter,0.0,0.0
+dense_trans_rerank50,0.9777777777777779,0.6928571428571428
+dense_trans_rerank50_profilefilter,0.0,0.0
